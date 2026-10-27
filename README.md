@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=650&lines=root%40kali%3A~%23+whoami;Blue+Team+%26+SOC+Analyst;Python+%26+Java+Developer;Sempre+aprendendo..." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=650&lines=root%40kali%3A~%23+whoami;Blue+Team+%26+SOC+Analyst;Python+%26+Java+Developer;Always+learning..." alt="Typing SVG" />
 
 <br/>
 
@@ -13,19 +13,19 @@
 
 ```bash
 $ whoami
-> Calebe | Blue Team & SOC Analyst (em formação)
+> Calebe | Blue Team & SOC Analyst (in training)
 
-$ cat objetivo.txt
-> Detectar, analisar e responder a ameaças antes que causem dano.
-> Automatizando defesa com Python. Estudando logs, redes e detecção.
+$ cat objective.txt
+> Detect, analyze and respond to threats before they cause damage.
+> Automating defense with Python. Studying logs, networks and detection.
 
 $ location --show
-> Brasil 🇧🇷
+> Brazil 🇧🇷
 ```
 
 <br/>
 
-### `> stack & ferramentas`
+### `> stack & tools`
 
 <div align="center">
 
@@ -39,37 +39,37 @@ $ location --show
 
 <br/>
 
-### `> certificações & plataformas`
+### `> certifications & platforms`
 
 <div align="center">
 
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-000000?style=for-the-badge&logo=tryhackme&logoColor=39FF14)
-![Security+](https://img.shields.io/badge/CompTIA_Security%2B-Em_Estudo-39FF14?style=for-the-badge&labelColor=000000)
+![Security+](https://img.shields.io/badge/CompTIA_Security%2B-Studying-39FF14?style=for-the-badge&labelColor=000000)
 
 </div>
 
 <br/>
 
-### `> projetos em destaque`
+### `> featured projects`
 
 **[CyberWatch](https://github.com/calebe-sec/CyberWatch)**
-Scanner de rede modular feito do zero em Python — scan TCP, banner grabbing, fingerprinting de serviços, enumeração HTTP, consulta de CVEs via API do NVD e scan UDP com pipelines separados por design.
+Modular network scanner built from scratch in Python — TCP scanning, banner grabbing, service fingerprinting, HTTP enumeration, CVE lookup via the NVD API, and UDP scanning with pipelines kept separate by design.
 
 **[SovereignC2](https://github.com/calebe-sec/SovereignC2)**
-Framework de Command & Control simplificado, construído para fins educacionais e de pesquisa — explora como agentes se comunicam com um servidor central, modelo de execução baseado em tarefas e arquitetura modular (agent/server/crypto). Ainda incompleto por design, servindo como base de estudo sobre infraestrutura ofensiva a partir de uma perspectiva defensiva.
+A simplified Command & Control framework built for educational and research purposes — exploring how agents communicate with a central server, a task-based execution model, and a modular architecture (agent/server/crypto). Still incomplete by design, serving as a study foundation on offensive infrastructure from a defensive perspective.
 
 **[BRUTUS.py](https://github.com/calebe-sec/BRUTUS.py)**
-Ferramenta modular de teste de autenticação — brute-force em HTTP forms e SSH, além de hash cracking (MD5/SHA) offline — com suporte a wordlists externas e execução multi-thread. Desenvolvida para uso ético e autorizado em pentest e prática de red team.
+Modular authentication testing tool — brute-force against HTTP forms and SSH, plus offline hash cracking (MD5/SHA) — with support for external wordlists and multi-threaded execution. Built for ethical, authorized use in pentesting and red team practice.
 
 **[TryHackMe Writeups](https://github.com/calebe-sec/tryhackme-writeups)**
-Documentação completa do processo investigativo de cada room — objetivo, conceitos, como cheguei na resposta, e principais aprendizados.
+Full documentation of the investigative process for each room — objective, concepts, how I found the answer, and key takeaways.
 
 **[LogRecon](https://github.com/calebe-sec/logRecon)**
-Ferramenta em Java para análise de logs, voltada à detecção de padrões suspeitos e apoio em investigações de segurança.
+A Java tool for log analysis, aimed at detecting suspicious patterns and supporting security investigations.
 
 <br/>
 
-### `> estatísticas`
+### `> stats`
 
 <div align="center">
 
@@ -82,7 +82,7 @@ Ferramenta em Java para análise de logs, voltada à detecção de padrões susp
 
 <br/>
 
-### `> conecte-se`
+### `> connect`
 
 <div align="center">
 
