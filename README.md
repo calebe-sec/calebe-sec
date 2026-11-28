@@ -52,20 +52,20 @@ $ location --show
 
 ### `> featured projects`
 
+**[Mini-siem](https://github.com/calebe-sec/mini-siem.git)**
+An AI-powered SIEM for triage (Sentinel) and Java for the database and API (Logrecon)
+
 **[CyberWatch](https://github.com/calebe-sec/CyberWatch)**
 Modular network scanner built from scratch in Python — TCP scanning, banner grabbing, service fingerprinting, HTTP enumeration, CVE lookup via the NVD API, and UDP scanning with pipelines kept separate by design.
-
-**[SovereignC2](https://github.com/calebe-sec/SovereignC2)**
-A simplified Command & Control framework built for educational and research purposes — exploring how agents communicate with a central server, a task-based execution model, and a modular architecture (agent/server/crypto). Still incomplete by design, serving as a study foundation on offensive infrastructure from a defensive perspective.
-
-**[BRUTUS.py](https://github.com/calebe-sec/BRUTUS.py)**
-Modular authentication testing tool — brute-force against HTTP forms and SSH, plus offline hash cracking (MD5/SHA) — with support for external wordlists and multi-threaded execution. Built for ethical, authorized use in pentesting and red team practice.
 
 **[TryHackMe Writeups](https://github.com/calebe-sec/tryhackme-writeups)**
 Full documentation of the investigative process for each room — objective, concepts, how I found the answer, and key takeaways.
 
-**[LogRecon](https://github.com/calebe-sec/logRecon)**
-A Java tool for log analysis, aimed at detecting suspicious patterns and supporting security investigations.
+**[BRUTUS.py](https://github.com/calebe-sec/BRUTUS.py)**
+Modular authentication testing tool — brute-force against HTTP forms and SSH, plus offline hash cracking (MD5/SHA) — with support for external wordlists and multi-threaded execution. Built for ethical, authorized use in pentesting and red team practice.
+
+**[SovereignC2](https://github.com/calebe-sec/SovereignC2)**
+A simplified Command & Control framework built for educational and research purposes — exploring how agents communicate with a central server, a task-based execution model, and a modular architecture (agent/server/crypto). Still incomplete by design, serving as a study foundation on offensive infrastructure from a defensive perspective.
 
 <br/>
 
