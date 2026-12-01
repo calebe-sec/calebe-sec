@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=650&lines=root%40kali%3A~%23+whoami;Blue+Team+%26+SOC+Analyst;Python+%26+Java+Developer;Always+learning..." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=650&lines=root%40kali%3A~%23+whoami;Cybersecurity+Student;Offensive+%26+Defensive+Security;Python+%26+Java+Developer;Always+learning..." alt="Typing SVG" />
 
 <br/>
 
@@ -13,11 +13,12 @@
 
 ```bash
 $ whoami
-> Calebe | Blue Team & SOC Analyst (in training)
+> Calebe | Cybersecurity Student (Offensive & Defensive Security)
 
 $ cat objective.txt
-> Detect, analyze and respond to threats before they cause damage.
-> Automating defense with Python. Studying logs, networks and detection.
+> Learn to attack and learn to detect: the best defenders understand
+> the attacker, and the best attackers understand what they leave behind.
+> Building my own tools in Python and Java, from scanners to detection pipelines.
 
 $ location --show
 > Brazil 🇧🇷
@@ -34,6 +35,8 @@ $ location --show
 ![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=39FF14)
 ![NixOS](https://img.shields.io/badge/NixOS-000000?style=for-the-badge&logo=nixos&logoColor=39FF14)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=39FF14)
+![Wireshark](https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=39FF14)
+![Nmap](https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logoColor=39FF14)
 
 </div>
 
@@ -52,24 +55,24 @@ $ location --show
 
 ### `> featured projects`
 
-**[Mini-siem](https://github.com/calebe-sec/mini-siem.git)**
-An AI-powered SIEM for triage (Sentinel) and Java for the database and API (Logrecon)
-
-**[CyberWatch](https://github.com/calebe-sec/CyberWatch)**
-Modular network scanner built from scratch in Python — TCP scanning, banner grabbing, service fingerprinting, HTTP enumeration, CVE lookup via the NVD API, and UDP scanning with pipelines kept separate by design.
-
-**[TryHackMe Writeups](https://github.com/calebe-sec/tryhackme-writeups)**
-Full documentation of the investigative process for each room — objective, concepts, how I found the answer, and key takeaways.
+#### Offensive
 
 **[BRUTUS.py](https://github.com/calebe-sec/BRUTUS.py)**
 Modular authentication testing tool — brute-force against HTTP forms and SSH, plus offline hash cracking (MD5/SHA) — with support for external wordlists and multi-threaded execution. Built for ethical, authorized use in pentesting and red team practice.
 
 **[SovereignC2](https://github.com/calebe-sec/SovereignC2)**
-A simplified Command & Control framework built for educational and research purposes — exploring how agents communicate with a central server, a task-based execution model, and a modular architecture (agent/server/crypto). Still incomplete by design, serving as a study foundation on offensive infrastructure from a defensive perspective.
+A simplified Command & Control framework built for educational and research purposes — exploring how agents communicate with a central server, a task-based execution model, and a modular architecture (agent/server/crypto). Still incomplete by design, serving as a study foundation on offensive infrastructure.
 
-<br/>
+**[CyberWatch](https://github.com/calebe-sec/CyberWatch)**
+Modular network scanner built from scratch in Python — TCP scanning, banner grabbing, service fingerprinting, HTTP enumeration, CVE lookup via the NVD API, and UDP scanning with pipelines kept separate by design.
 
-</div>
+#### Defensive
+
+**[Mini-SIEM](https://github.com/calebe-sec/mini-siem)**
+A detection pipeline with Sentinel (Python) for detection and triage, and LogRecon (Java, Spring Boot) for storage and API. Building it taught me which traces an attack leaves in the logs.
+
+**[TryHackMe Writeups](https://github.com/calebe-sec/tryhackme-writeups)**
+Full documentation of the investigative process for each room (SOC alert triage, phishing, Splunk, Elastic and more) — objective, concepts, how I found the answer, and key takeaways.
 
 <br/>
 
