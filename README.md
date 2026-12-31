@@ -13,7 +13,7 @@ I'm Calebe, an Information Security student from Brazil. I learn how attacks wor
 
 ## Featured projects
 
-### [Mini-SIEM](https://github.com/calebe-sec/mini-siem)
+### [LogSentry](https://github.com/calebe-sec/LogSentry)
 
 A detection pipeline that turns SSH logs into security alerts, split into two services that talk over a REST API.
 
